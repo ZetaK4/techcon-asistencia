@@ -1,67 +1,28 @@
 <!doctype html>
-<html lang="es-PE">
-
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="theme-color" content="#142e2c">
-  <title>Control técnico · Techcon Group</title>
-  <link rel="stylesheet" href="./estilos.css">
-  <script defer src="https://www.gstatic.com/firebasejs/12.7.0/firebase-app-compat.js"></script>
-  <script defer src="https://www.gstatic.com/firebasejs/12.7.0/firebase-auth-compat.js"></script>
-  <script defer src="https://www.gstatic.com/firebasejs/12.7.0/firebase-firestore-compat.js"></script>
-  <script defer src="./app.js"></script>
-</head>
-
-<body>
-  <header>
-    <div class="brand"><b class="logo">TC</b>
-      <div><strong>Techcon Group</strong><small>Operaciones técnicas</small></div>
-    </div>
-    <div id="connection"><span class="mode" id="status">Conectando…</span>
-      <button id="logout" hidden>Salir</button>
-    </div>
-  </header>
-  <section id="access">
-    <h2 id="welcome">Acceso al panel</h2>
-    <p id="message" role="status">Cargando Firebase. Si este mensaje continúa, revisa tu conexión y vuelve a cargar la
-      página.</p>
-    <form id="login" hidden>
-      <label>Correo electrónico<input id="email" type="email" autocomplete="username" required></label>
-      <label>Contraseña<input id="password" type="password" autocomplete="current-password" required></label>
-      <button class="primary">Iniciar sesión</button>
-    </form>
-    <div id="start" hidden>
-      <button id="import" class="primary" hidden>Usar registros de este navegador</button>
-      <button id="empty">Empezar sin registros</button>
-      <button id="demo">Usar ejemplos de ayer</button>
-    </div>
-    <button id="retry" hidden>Reintentar</button>
-  </section>
-  <div id="workspace" hidden>
-    <nav aria-label="Secciones"><button data-view="panel">Panel general</button><button
-        data-view="asistencia">Asistencia</button><button data-view="trabajos">Trabajos</button><button
-        data-view="reportes">Reportes</button></nav>
-    <main>
-      <div class="heading">
-        <div><small class="kicker">ÁREA TÉCNICA</small>
-          <h1 id="title"></h1>
-        </div><button id="action" class="primary"></button>
-      </div>
-      <div id="content"></div>
-    </main>
+<html lang="es-PE"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#062841"><title>Control técnico · Techcon Group</title><link rel="stylesheet" href="./estilos.css"><script defer src="https://www.gstatic.com/firebasejs/12.7.0/firebase-app-compat.js"></script>
+<script defer src="https://www.gstatic.com/firebasejs/12.7.0/firebase-auth-compat.js"></script>
+<script defer src="https://www.gstatic.com/firebasejs/12.7.0/firebase-firestore-compat.js"></script>
+<script defer src="./app.js"></script></head>
+<body><header><div class="brand"><b class="logo">TC</b><div><strong>Techcon Group</strong><small>Operaciones técnicas</small></div></div><div id="connection"><span class="mode" id="status">Conectando…</span>
+<button id="logout" hidden>Salir</button></div></header>
+<section id="access">
+  <h2 id="welcome">Acceso al panel</h2>
+  <p id="message" role="status">Cargando Firebase. Si este mensaje continúa, revisa tu conexión y vuelve a cargar la página.</p>
+  <form id="login" hidden>
+    <label>Correo electrónico<input id="email" type="email" autocomplete="username" required></label>
+    <label>Contraseña<input id="password" type="password" autocomplete="current-password" required></label>
+    <button class="primary">Iniciar sesión</button>
+  </form>
+  <div id="start" hidden>
+    <button id="import" class="primary" hidden>Usar registros de este navegador</button>
+    <button id="empty">Empezar sin registros</button>
+    <button id="demo">Usar ejemplos de ayer</button>
   </div>
-  <footer>Technology Consulting Group S.A.C. <span>Control de asistencia y productividad</span></footer>
-  <dialog id="dialog">
-    <form id="form">
-      <div class="dialoghead">
-        <h2 id="dialogtitle"></h2><button type="button" id="close" aria-label="Cerrar">×</button>
-      </div>
-      <div id="fields"></div>
-      <p id="error" role="alert"></p><button class="primary">Guardar registro</button>
-    </form>
-  </dialog>
-  <div id="notice" role="status"></div>
-</body>
-
-</html>
+  <button id="retry" hidden>Reintentar</button>
+</section>
+<div id="workspace" hidden>
+<nav aria-label="Secciones"><button data-view="panel">Panel general</button><button data-view="asistencia">Asistencia</button><button data-view="trabajos">Trabajos</button><button data-view="reportes">Reportes</button></nav>
+<main><div class="heading"><div><small class="kicker">ÁREA TÉCNICA</small><h1 id="title"></h1></div><button id="action" class="primary"></button></div><div id="content"></div></main></div>
+<footer>Technology Consulting Group S.A.C. · RUC 20602174060 <span>Control de asistencia y productividad</span></footer>
+<dialog id="dialog"><form id="form"><div class="dialoghead"><h2 id="dialogtitle"></h2><button type="button" id="close" aria-label="Cerrar">×</button></div><div id="fields"></div><p id="error" role="alert"></p><button class="primary">Guardar registro</button></form></dialog>
+<div id="notice" role="status"></div></body></html>
