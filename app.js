@@ -253,7 +253,7 @@ $("import").onclick = () => initialize(localRecords());
 
 function updateRecords(data, action) {
   if (!data) throw new UserError("Vuelve a abrir el panel.");
-  const {p, kind, time, start, name, type} = action;
+  const {p, kind, time, start, end, name, type} = action;
   const active = r => r.p === p && !r.end;
   const shift = data.shifts.find(active);
   const job = data.jobs.find(active);
