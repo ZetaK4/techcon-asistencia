@@ -146,7 +146,9 @@ function screen(mode, title, message) {
 
 function failure(error) {
   if (error.code === "permission-denied") return "Acceso denegado. Publica las reglas de firestore.rules en Firestore → Reglas y vuelve a intentarlo.";
-  return error instanceof UserError ? error.message : "Revisa Internet y vuelve a intentarlo. Código: " + (error.code || "error de conexión");
+  if (error instanceof UserError || error.name === "UserError") return error.message;
+  if (error.code) return "No se pudo guardar. Código: " + error.code + (error.message ? " · " + error.message : "");
+  return "No se pudo guardar. " + (error.message || "Error inesperado del navegador.");
 }
 
 auth.onAuthStateChanged(user => {
